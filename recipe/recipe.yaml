@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-microsoft-mssql
-  version: "4.7.3"
+  version: "4.8.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_microsoft_mssql-${{ version }}.tar.gz
-  sha256: 69919327750589853ca4b3b09e4a11156520556d0ee56f67391ac64fd4bc058b
+  sha256: eea626457a50fc0216173a3f6e5b301cac29fa504cb147ac79989741ecd23af9
 
 build:
   noarch: python
